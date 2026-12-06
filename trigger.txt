@@ -1,1 +1,2 @@
-traefik:v3.7.19 registry.cn-hangzhou.aliyuncs.com/hujiaming/traefik:v3.7.19
+rancher/rancher:v2.16.0 registry.cn-hangzhou.aliyuncs.com/hujiaming/rancher:v2.16.0
+rancher/rancher-agent:v2.16.0 registry.cn-hangzhou.aliyuncs.com/hujiaming/rancher-agent:v2.16.0
