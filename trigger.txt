@@ -1,1 +1,1 @@
-rancher/rancher-assets:v2.16-20261126T1714Z registry.cn-hangzhou.aliyuncs.com/hujiaming/rancher-assets:v2.16-20261126T1714Z
+ghcr.io/headlamp-k8s/headlamp:v0.46.0 registry.cn-hangzhou.aliyuncs.com/hujiaming/headlamp:v0.46.0
