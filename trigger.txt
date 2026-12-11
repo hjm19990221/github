@@ -1,1 +1,1 @@
-ghcr.io/headlamp-k8s/headlamp:v0.46.0 registry.cn-hangzhou.aliyuncs.com/hujiaming/headlamp:v0.46.0
+k8s.m.daocloud.io/kube-apiserver:v1.36.4 registry.cn-hangzhou.aliyuncs.com/hujiaming/kube-apiserver:v1.36.4 
