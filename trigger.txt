@@ -1,1 +1,1 @@
-k8s.m.daocloud.io/kube-apiserver:v1.36.4 registry.cn-hangzhou.aliyuncs.com/hujiaming/kube-apiserver:v1.36.4 
+jenkins/jenkins:2.580.3-lts-jdk21 registry.cn-hangzhou.aliyuncs.com/hujiaming/jenkins:2.580.3-lts-jdk21
